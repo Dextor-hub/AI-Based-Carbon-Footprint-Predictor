@@ -1,0 +1,16 @@
+electricity_kwh,vehicles_km,fuel_type,renewable_usage,carbon_footprint
+120,300,Petrol,No,220
+150,250,Diesel,No,260
+90,100,Electric,Yes,90
+200,400,Petrol,No,320
+80,50,Electric,Yes,70
+170,350,Diesel,No,280
+60,30,Electric,Yes,60
+140,200,Petrol,No,230
+110,150,Diesel,No,210
+95,120,Electric,Yes,85
+180,380,Petrol,No,300
+130,180,Diesel,No,240
+75,40,Electric,Yes,65
+160,320,Petrol,No,270
+100,140,Electric,Yes,95
